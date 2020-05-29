@@ -12,6 +12,6 @@
 
 1. [收款](/Zenologo/camel/wiki/7.-收款)
 
-1. [国际物流跟踪]()
+1. [国际物流跟踪](/Zenologo/camel/wiki/8.-国际物流跟踪)
 
 1. [售后]()
