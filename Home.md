@@ -10,8 +10,8 @@
 
 1. [信息自动录入](/Zenologo/camel/wiki/5.-信息自动录入)
 
-1. [收款](/Zenologo/camel/wiki/7.-收款)
+1. [收款](/Zenologo/camel/wiki/6.-收款)
 
-1. [国际物流跟踪](/Zenologo/camel/wiki/8.-国际物流跟踪)
+1. [国际物流跟踪](/Zenologo/camel/wiki/7.-国际物流跟踪)
 
 1. [售后](/Zenologo/camel/wiki/8.-售后)
