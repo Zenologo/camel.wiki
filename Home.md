@@ -6,9 +6,9 @@
 
 1. [预估运费](/Zenologo/camel/wiki/预估运费)
 
-1. [信息补充]()
+1. [信息补充](/Zenologo/camel/wiki/4.-信息补充)
 
-1. [信息自动录入]()
+1. [信息自动录入](/Zenologo/camel/wiki/5.-信息自动录入)
 
 1. [收款](/Zenologo/camel/wiki/7.-收款)
 
